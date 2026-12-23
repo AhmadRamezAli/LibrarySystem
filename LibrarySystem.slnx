@@ -1,7 +1,8 @@
 <Solution>
   <Project Path="LibrarySystem.API/LibrarySystem.API.csproj" />
-  <Project Path="LibrarySystem.Business/LibrarySystem.Business.csproj" />
-  <Project Path="LibrarySystem.DataAccess/LibrarySystem.DataAccess.csproj" />
+  <Project Path="LibrarySystem.Application/LibrarySystem.Application.csproj" />
+  <Project Path="LibrarySystem.Contract/LibrarySystem.Contract.csproj" />
   <Project Path="LibrarySystem.Domain/LibrarySystem.Domain.csproj" />
+  <Project Path="LibrarySystem.Infrastructure/LibrarySystem.Infrastructure.csproj" />
   <Project Path="LibrarySystem.Integrations/LibrarySystem.Integrations.csproj" />
 </Solution>
