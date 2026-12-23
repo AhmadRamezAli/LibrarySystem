@@ -1,2 +1,9 @@
 ﻿/.vs/LibrarySystem.slnx/FileContentIndex
 /.vs/LibrarySystem.slnx/v18
+
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio local settings
+.vs/
